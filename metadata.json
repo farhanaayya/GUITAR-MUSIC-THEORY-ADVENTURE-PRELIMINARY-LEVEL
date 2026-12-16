@@ -1,0 +1,6 @@
+{
+  "name": "Guitar Music Theory Adventure – Preliminary Level",
+  "description": "An interactive educational music theory game for beginner guitar students preparing for the ANZCA Music Theory – Pathway to Preliminary syllabus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
